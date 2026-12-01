@@ -63,7 +63,8 @@ def create_processor(config, list_processor=False):
     Args:
         config: конфиг для обработки.
         list_processor: в случае, если True, внутрь процессора подается
-            process_list_of_dicts_with_config, иначе process_dictionary_with_config
+            process_list_of_dicts_with_config, иначе
+            process_dictionary_with_config
 
     Returns:
         Функцию, которой достаточно передать данные: processor(data).
